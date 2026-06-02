@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر موسيقاتي - من نحن & تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="الصور/mosiqati.png" alt="شعار متجر موسيقاتي">
+            <span>متجر موسيقاتي</span>
+        </div>
+
+        <nav>
+            <a href="الصفحه الرئيسية.html" class="active">
+                <img src="الصور/زر المنزل.png" alt="الرئيسية" class="nav-icon">
+            </a>
+
+            <a href="المتجر.html">
+                <img src="الصور/زر المتجر.png" alt="المتجر" class="nav-icon">
+            </a>
+
+            <a href="الهدايا.html">
+                <img src="الصور/زر الهدايا.png" alt="الهدايا" class="nav-icon">
+            </a>
+
+            <a href="العروض الخاصه.html">
+                <img src="الصور/زر العروض.png" alt="العروض الخاصة" class="nav-icon">
+            </a>
+
+            <a href="تواصل معنا.html">
+                <img src="الصور/زر الاستعلامات.png" alt="تواصل معنا" class="nav-icon">
+            </a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="about-box">
+            <h2>من نحن؟</h2>
+
+            <p>
+                متجر موسيقاتي هو علامة تجارية رائدة تأسست بهدف
+                تلبية احتياجات الموسيقيين سواء كانوا مبتدئين أو
+                محترفين. نحن فخورون بتقديم آلات موسيقية منتقاة
+                بعناية من أفضل المصانع العالمية مع تقديم خدمة
+                عملاء تليق بجمال الفن الذي تقدمونه.
+            </p>
+        </div>
+
+        <div class="contact-section">
+
+            <h2>تواصل معنا</h2>
+
+            <form onsubmit="alert('تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.'); return false;">
+
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" required placeholder="أدخل اسمك هنا">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" required placeholder="name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">رسالتك</label>
+                    <textarea id="message" rows="5" required placeholder="اكتب استفسارك أو طلبك هنا..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="padding:12px 25px;">
+                    إرسال الرسالة
+                </button>
+
+            </form>
+
+            <div class="social-channels">
+
+                <hr style="border:0; border-top:1px solid #333; margin:20px 0;">
+
+                <p>
+                    الدعم الفني المباشر:
+                    <span style="color:#ffb703;">
+                        +962775691505
+                    </span>
+                </p>
+
+                <p>
+                    البريد الإلكتروني:
+                    <span style="color:#ffb703;">
+                        laithsalh802@gmail.com
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

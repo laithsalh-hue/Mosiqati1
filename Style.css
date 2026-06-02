@@ -1,0 +1,276 @@
+/* إعدادات عامة للموقع */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+body { 
+    background-color: #000000; 
+    color: #fff; 
+    line-height: 1.6; 
+}
+
+/* الهيدر وشريط التنقل والشعار */
+header { 
+    background-color: #000000; 
+    padding: 25px 20px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    border-bottom: 2px solid #ffffff; 
+}
+.logo { 
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px; 
+    font-weight: bold; 
+    color: #ffb703; 
+}
+.logo img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffb703;
+}
+nav {
+    display: flex;
+    align-items: center;
+}
+nav a { 
+    color: #fff; 
+    text-decoration: none; 
+    margin: 0 15px; 
+    font-weight: bold; 
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+}
+nav a:hover, nav a.active { 
+    color: #ffb703; 
+}
+
+/* تنسيق الأيقونات الجديدة في شريط التنقل (المنزل والمتجر) */
+.nav-icon {
+    width: 26px; /* حجم متناسق وموحد للأيقونات */
+    height: auto;
+    transition: 0.3s;
+}
+nav a:hover .nav-icon, nav a.active .nav-icon {
+    filter: brightness(1.2); /* تفتيح الأيقونات عند التمرير أو التفعيل */
+}
+
+/* قسم الترحيب (Hero Section) */
+.hero { 
+    background: linear-gradient(rgba(243, 243, 243, 0.7), rgba(0, 0, 0, 0.7)), url('c:\Users\laiit\OneDrive\Desktop\مواقع  mosiqati\الصور\mosiqati.png') no-repeat center/cover; 
+    height: 60vh; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    padding: 20px; 
+}
+.hero h1 { 
+    font-size: 48px; 
+    color: #ffb703; 
+    margin-bottom: 10px; 
+}
+.hero p { 
+    font-size: 20px; 
+    max-width: 600px; 
+}
+
+/* العناوين والشبكة العامة للمنتجات */
+.section-title { 
+    text-align: center; 
+    margin: 40px 0 10px; 
+    color: #ffb703; 
+    font-size: 28px; 
+}
+.subtitle { 
+    text-align: center; 
+    color: #aaa; 
+    margin-bottom: 30px; 
+}
+.products-grid { 
+    display: flex; 
+    justify-content: center; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    padding: 20px; 
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+/* كرت المنتج */
+.product-card { 
+    background-color: #1a1a1a; 
+    border: 1px solid #333; 
+    border-radius: 8px; 
+    width: 280px; 
+    padding: 15px; 
+    text-align: center; 
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.product-card:hover { 
+    transform: translateY(-5px); 
+    border-color: #ffb703; 
+}
+.product-card img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 5px; 
+}
+.product-card h3 { 
+    margin: 15px 0 10px; 
+    font-size: 20px; 
+}
+.product-card p { 
+    color: #ffb703; 
+    font-weight: bold; 
+    font-size: 18px; 
+    margin-bottom: 15px; 
+}
+
+/* الأزرار بمختلف أنواعها */
+.btn { 
+    background-color: #ffb703; 
+    color: #121212; 
+    padding: 15px 25px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    text-decoration: none; 
+    display: inline-block; 
+    transition: 0.3s; 
+}
+.btn:hover { 
+    background-color: #fb8500; 
+    color: #fff; 
+}
+.btn-buy { 
+    background-color: #e63946; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    width: 100%; 
+    transition: 0.3s; 
+}
+.btn-buy:hover { 
+    background-color: #d62828; 
+}
+.btn-gift { 
+    background-color: #023e8a; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    width: 100%; 
+    transition: 0.3s; 
+}
+.btn-gift:hover { 
+    background-color: #0077b6; 
+}
+
+/* قسم العروض الخاصة */
+.offers-container { 
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
+    flex-wrap: wrap; 
+    padding: 20px; 
+}
+.offer-card { 
+    background: linear-gradient(145deg, #1a1a1a, #2a2a2a); 
+    border: 2px dashed #ffb703; 
+    border-radius: 12px; 
+    width: 350px; 
+    padding: 20px; 
+    text-align: center; 
+    position: relative; 
+}
+.badge { 
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    background-color: #e63946; 
+    color: white; 
+    padding: 5px 10px; 
+    font-size: 14px; 
+    font-weight: bold; 
+    border-radius: 3px; 
+}
+.price-old { 
+    text-decoration: line-through; 
+    color: #888; 
+    font-size: 16px; 
+}
+.price-new { 
+    color: #2a9d8f; 
+    font-size: 24px; 
+    font-weight: bold; 
+    margin-bottom: 15px; 
+}
+
+/* قسم من نحن وتواصل معنا */
+.container { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 40px 20px; 
+}
+.about-box { 
+    background-color: #1a1a1a; 
+    padding: 30px; 
+    border-radius: 8px; 
+    margin-bottom: 40px; 
+    border-right: 5px solid #ffb703; 
+}
+.about-box h2 { 
+    color: #ffb703; 
+    margin-bottom: 15px; 
+}
+.contact-section { 
+    background-color: #1a1a1a; 
+    padding: 30px; 
+    border-radius: 8px; 
+}
+.contact-section h2 { 
+    color: #ffb703; 
+    margin-bottom: 20px; 
+}
+.form-group { 
+    margin-bottom: 15px; 
+}
+.form-group label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+}
+.form-group input, .form-group textarea { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #333; 
+    background-color: #222; 
+    color: #fff; 
+    border-radius: 5px; 
+}
+.form-group input:focus, .form-group textarea:focus { 
+    border-color: #ffb703; 
+    outline: none; 
+}
+.social-channels { 
+    margin-top: 30px; 
+    text-align: center; 
+}
+
